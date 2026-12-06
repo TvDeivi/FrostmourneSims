@@ -1,5 +1,14 @@
 # FrostmourneSims changelog
 
+## v0.1.3 Beta candidate
+
+- Batch keeps same-ID gear configurations with different gems or enchants, uses comparable iteration counts for the equipped control, and handles sparse raid slots.
+- Boss APL conditions follow the current target. The Frost Death Knight rotation with Unholy subspec checks both Frost runes before its Unbreakable Armor sequence. Automatic Unholy rotations respect whether Scourge Strike was learned.
+- Restores General Vezax to the encounter picker and adds 10-player Hodir and Algalon. Their spell ranks are distinct, with parts of encounter timing and positioning estimated.
+- Adds Restoration Druid Wild Growth and a raid-healing APL. Shadow Priest T8 set bonuses have functional tests in all rules modes.
+- FrostmourneExporter 2.0.3 flags an unresolved racial kit. The simulator preserves unknown glyphs and displays import notices after the dialog closes.
+- Still needs an in-game check of this addon version and server combat data for unconfirmed effects and encounters.
+
 ## v0.1.2 Beta
 
 - Added all six custom Frostmourne glyphs to the class selectors and character importer.
