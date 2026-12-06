@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.5 Beta
+
+- Añade el preset de General Vezax de 10 jugadores con estadísticas de referencia de Wrath. Los tiempos, los vapores y el ajuste live siguen pendientes de verificación.
+- El descuento de Shadow Crash se aplica tras los modificadores de coste de cada hechizo. Las acumulaciones de Arcane Blast dejan de alterar el descuento y el coste se restaura al salir del charco.
+- El selector avanzado distingue IA que comparten ID de NPC. Editar un objetivo deja disponibles los presets originales.
+
 ## v0.1.4 Beta
 
 - Firestarter aplica la probabilidad por impacto de cada rango. La APL de Fuego en área conserva la prioridad de Flamestrike instantáneo con el proc activo.

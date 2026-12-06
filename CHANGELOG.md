@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.5 Beta
+
+- Adds a 10-player General Vezax preset with reference Wrath stats. Encounter timing, vapor handling and live tuning still need verification.
+- Shadow Crash applies its discount after spell-specific mana cost modifiers. Arcane Blast stacks no longer distort the discount or leave an incorrect cost after exiting the pool.
+- The advanced encounter picker distinguishes AIs that share an NPC ID. Editing a target leaves the original presets available for reuse.
+
 ## v0.1.4 Beta
 
 - Firestarter uses the correct chance per landed hit for each rank. Fire AoE keeps its instant Flamestrike priority when the proc is active.
