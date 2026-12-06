@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.9 Beta
+
+- EP reports errors from baseline and stat-variation simulations instead of returning empty weights or interrupting the simulation worker.
+- Imported profiles with shortened bonus-stat arrays produce the same weights as equivalent zero-padded profiles.
+
 ## v0.1.8 Beta
 
 - Health-based encounters end when the damage threshold is reached. DPS and other per-second metrics use the actual fight duration, and rotation conditions retain fractional seconds.

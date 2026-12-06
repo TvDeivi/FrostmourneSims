@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.9 Beta
+
+- EP muestra los errores de la simulación base y de las variantes de estadísticas, evitando resultados vacíos y fallos del proceso de simulación.
+- Los perfiles importados con listas abreviadas de estadísticas adicionales producen los mismos pesos que los perfiles equivalentes completados con ceros.
+
 ## v0.1.8 Beta
 
 - Los encuentros por salud terminan al alcanzar el umbral de daño. El DPS y las demás métricas por segundo usan la duración real del combate. Las condiciones de rotación conservan las fracciones de segundo.
