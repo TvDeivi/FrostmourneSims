@@ -1,5 +1,12 @@
 # FrostmourneSims changelog
 
+## v0.1.6 Beta
+
+- Fan of Knives can use Cold Blood without Felstriker equipped and waits while the Felstriker proc is active.
+- Blood tank queues Rune Strike without reserving runic power for an unlearned Dancing Rune Weapon. Runeforge and sigil effects register before the first simulation.
+- Elemental's advanced rotation uses the shared Illustration of the Dragon Soul aura for both item IDs and requires an available Fire Elemental before starting the snapshot sequence.
+- APL duration arithmetic keeps unavailable cooldowns from wrapping into negative time.
+
 ## v0.1.5 Beta
 
 - Adds a 10-player General Vezax preset with reference Wrath stats. Encounter timing, vapor handling and live tuning still need verification.

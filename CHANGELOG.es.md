@@ -1,5 +1,12 @@
 # Historial de FrostmourneSims
 
+## v0.1.6 Beta
+
+- Fan of Knives usa Cold Blood sin Felstriker equipado y espera mientras su proc esté activo.
+- Sangre tanque puede encolar Rune Strike sin reservar poder rúnico para Dancing Rune Weapon si falta el talento. Las forjas de runas y los sigilos se registran antes de la primera simulación.
+- La APL avanzada de Elemental usa el aura común de Illustration of the Dragon Soul para ambos IDs y exige Fire Elemental disponible antes de iniciar la secuencia de snapshot.
+- Las operaciones de duración de las APL evitan que las recargas no disponibles desborden a tiempo negativo.
+
 ## v0.1.5 Beta
 
 - Añade el preset de General Vezax de 10 jugadores con estadísticas de referencia de Wrath. Los tiempos, los vapores y el ajuste live siguen pendientes de verificación.
