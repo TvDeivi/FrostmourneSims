@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.7 Beta
+
+- Fan of Knives lanza Tricks of the Trade con otro jugador de banda como destinatario válido. Sin destinatario válido, el pícaro conserva la energía y el GCD.
+- Las consultas APL de disponibilidad conservan el coste del lanzamiento y la espera por maná.
+- Una secuencia estricta bloqueada cede el turno a la siguiente prioridad hasta que avance el tiempo de simulación.
+
 ## v0.1.6 Beta
 
 - Fan of Knives usa Cold Blood sin Felstriker equipado y espera mientras su proc esté activo.

@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.7 Beta
+
+- Fan of Knives casts Tricks of the Trade when the rogue has a valid raid recipient. An absent, invalid or self target leaves energy and the global cooldown available.
+- APL castability checks preserve the actual spell cost and mana-wait state.
+- A strict sequence that cannot complete yields to the next priority until simulation time advances.
+
 ## v0.1.6 Beta
 
 - Fan of Knives can use Cold Blood without Felstriker equipped and waits while the Felstriker proc is active.
