@@ -1,5 +1,12 @@
 # FrostmourneSims changelog
 
+## v0.1.10 Beta
+
+- Fixed-seed simulations return combat actions and resource breakdowns in a stable order.
+- Weapon swaps use socket bonuses and equipment stat multipliers and distinguish copies of the same item with different gems or enchants.
+- The two Armata Strigoi IDs share a single proc. The estimated effect follows the equipped weapon when swapping.
+- Expanded regression coverage for Illustration of the Dragon Soul and for agreement between Simulate, Batch and EP in all three modes.
+
 ## v0.1.9 Beta
 
 - EP reports errors from baseline and stat-variation simulations instead of returning empty weights or interrupting the simulation worker.

@@ -1,5 +1,12 @@
 # Historial de FrostmourneSims
 
+## v0.1.10 Beta
+
+- Las simulaciones con semilla fija devuelven las acciones de combate y los recursos en un orden estable.
+- El cambio de arma aplica los bonus de ranura y los multiplicadores de equipo. Distingue copias del mismo objeto con gemas o encantamientos distintos.
+- Los dos IDs de Armata Strigoi comparten un solo proc. El efecto estimado se activa según el arma equipada al intercambiarla.
+- Se amplían las regresiones de Ilustración del Alma de dragón y la comparación entre Simulate, Batch y EP en los tres modos.
+
 ## v0.1.9 Beta
 
 - EP muestra los errores de la simulación base y de las variantes de estadísticas, evitando resultados vacíos y fallos del proceso de simulación.
