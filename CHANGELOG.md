@@ -1,5 +1,12 @@
 # FrostmourneSims changelog
 
+## v0.1.11 Beta
+
+- Warlock cast times use the equipped weapon's haste when an alternate weapon is configured.
+- Black Magic can trigger only while the enchanted weapon is equipped.
+- Hodir's estimated campfire and Storm Cloud schedules retain fractional seconds.
+- Added functional checks for the Deathbringer and Darkruned set thresholds and for glyph interactions.
+
 ## v0.1.10 Beta
 
 - Fixed-seed simulations return combat actions and resource breakdowns in a stable order.

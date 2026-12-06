@@ -1,5 +1,12 @@
 # Historial de FrostmourneSims
 
+## v0.1.11 Beta
+
+- Los tiempos de lanzamiento de Brujo usan la celeridad del arma equipada aunque haya un arma alternativa configurada.
+- Magia negra solo puede activarse mientras el arma encantada esté equipada.
+- La cadencia estimada de las hogueras y Nube tormentosa de Hodir conserva las fracciones de segundo.
+- Se añaden pruebas funcionales de los umbrales de Deathbringer y Darkruned y de sus interacciones con glifos.
+
 ## v0.1.10 Beta
 
 - Las simulaciones con semilla fija devuelven las acciones de combate y los recursos en un orden estable.
