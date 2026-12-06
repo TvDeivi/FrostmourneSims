@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.12 Beta
+
+- Weapon swaps correctly remove and restore off-hand items when either equipment set leaves that slot empty. Stat deltas use the same set of affected slots as the swap.
+- Flametongue cannot imbue an empty slot, shield, or held off-hand item. Its glyph grants spell crit for weapons that are actually imbued.
+
 ## v0.1.11 Beta
 
 - Warlock cast times use the equipped weapon's haste when an alternate weapon is configured.

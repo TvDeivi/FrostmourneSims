@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.12 Beta
+
+- El cambio de armas retira y restaura la mano izquierda cuando uno de los equipos deja la ranura vacía. Los cambios de estadísticas se calculan sobre las ranuras que realmente se intercambian.
+- Flametongue solo imbuye armas. El glifo deja de aportar crítico con hechizos por una ranura vacía, un escudo o un objeto de mano izquierda que no sea un arma.
+
 ## v0.1.11 Beta
 
 - Los tiempos de lanzamiento de Brujo usan la celeridad del arma equipada aunque haya un arma alternativa configurada.
