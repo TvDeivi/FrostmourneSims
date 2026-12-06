@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.8 Beta
+
+- Los encuentros por salud terminan al alcanzar el umbral de daño. El DPS y las demás métricas por segundo usan la duración real del combate. Las condiciones de rotación conservan las fracciones de segundo.
+- Simulate, Batch y EP avisan si falta la salud del objetivo o su valor es inválido. EP se puede volver a calcular tras corregir el encuentro.
+
 ## v0.1.7 Beta
 
 - Fan of Knives lanza Tricks of the Trade con otro jugador de banda como destinatario válido. Sin destinatario válido, el pícaro conserva la energía y el GCD.

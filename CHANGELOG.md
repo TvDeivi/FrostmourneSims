@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.8 Beta
+
+- Health-based encounters end when the damage threshold is reached. DPS and other per-second metrics use the actual fight duration, and rotation conditions retain fractional seconds.
+- Simulate, Batch and EP report missing or invalid target health. EP can be retried after correcting the encounter.
+
 ## v0.1.7 Beta
 
 - Fan of Knives casts Tricks of the Trade when the rogue has a valid raid recipient. An absent, invalid or self target leaves energy and the global cooldown available.
