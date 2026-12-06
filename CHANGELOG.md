@@ -1,6 +1,13 @@
 # FrostmourneSims changelog
 
-## v0.1.3 Beta candidate
+## v0.1.4 Beta
+
+- Firestarter uses the correct chance per landed hit for each rank. Fire AoE keeps its instant Flamestrike priority when the proc is active.
+- Elemental Shaman rotations summon an enabled Fire Elemental even without a trinket snapshot. Snapshot actions keep priority during the opening window.
+- APL aura conditions now follow the current target when only some enemies have the aura. Missing auras still produce a diagnostic when no target has them.
+- Character imports close cleanly even if submitted during the dialog’s opening animation.
+
+## v0.1.3 Beta
 
 - Batch keeps same-ID gear configurations with different gems or enchants, uses comparable iteration counts for the equipped control, and handles sparse raid slots.
 - Boss APL conditions follow the current target. The Frost Death Knight rotation with Unholy subspec checks both Frost runes before its Unbreakable Armor sequence. Automatic Unholy rotations respect whether Scourge Strike was learned.

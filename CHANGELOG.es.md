@@ -1,6 +1,13 @@
 # Historial de FrostmourneSims
 
-## Candidata v0.1.3 Beta
+## v0.1.4 Beta
+
+- Firestarter aplica la probabilidad por impacto de cada rango. La APL de Fuego en área conserva la prioridad de Flamestrike instantáneo con el proc activo.
+- Las APL de Chamán Elemental invocan el elemental activado aunque falte un proc de abalorio. La secuencia de snapshot mantiene la prioridad inicial.
+- Las condiciones APL de auras siguen al objetivo actual cuando solo algunos enemigos tienen el aura. Sigue apareciendo un aviso si ningún objetivo la tiene.
+- La importación se cierra correctamente aunque se envíe durante la animación de apertura.
+
+## v0.1.3 Beta
 
 - Batch conserva configuraciones del mismo ID con gemas o encantamientos distintos, compara el equipo puesto con el mismo número de iteraciones y admite bandas con huecos.
 - Las condiciones APL del jefe siguen al objetivo actual. La rotación de Escarcha con secundaria Profano comprueba ambas runas antes de Unbreakable Armor. La rotación automática de Profano respeta si el personaje aprendió Scourge Strike.
