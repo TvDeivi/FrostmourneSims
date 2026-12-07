@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.21 Beta
+
+- Doomhammer puede activarse al equiparlo mediante un cambio de armas. Los pulsos de Choque de llamas dejan de activarlo mientras se usa otra arma.
+- Arma vorágine recalcula la frecuencia por golpe con la velocidad de las armas equipadas después del cambio, también con cuatro piezas de Rompemundos.
+
 ## v0.1.20 Beta
 
 - Golpe de tormenta comprueba los procs de las dos armas cuando ambas impactan. La tirada inicial deja de generar una oportunidad extra.

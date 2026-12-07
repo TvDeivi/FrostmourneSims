@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.21 Beta
+
+- Doomhammer can trigger after equipping it through a weapon swap. Flame Shock ticks can no longer trigger it while another weapon is equipped.
+- Maelstrom Weapon uses the equipped weapons’ speeds after a swap, including with the Worldbreaker four-piece bonus.
+
 ## v0.1.20 Beta
 
 - Stormstrike resolves two weapon-hit proc checks when both weapons connect. Its initial hit check no longer generates an extra proc attempt.
