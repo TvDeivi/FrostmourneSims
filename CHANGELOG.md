@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.25 Beta
+
+- Batch evaluates meta gem activation for each equipment set and checks known sockets, unique gems, Jewelcrafting and profession-exclusive enchants.
+- Batch retains equipment changes while it prepares combinations and creates full requests only for simulations in flight. All runs in one Batch operation use the same seed.
+
 ## v0.1.24 Beta
 
 - Batch checks melee weapon proficiencies and the talents of each compared build. Titan's Grip permits eligible weapons in the off hand, and Enhancement requires Dual Wield to use a weapon there.

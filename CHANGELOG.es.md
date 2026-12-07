@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.25 Beta
+
+- Batch evalúa la activación de la gema meta para cada equipo y comprueba ranuras, gemas únicas, joyería y encantamientos exclusivos de profesiones cuando el catálogo los identifica.
+- Batch conserva los cambios de equipo al preparar combinaciones y crea solicitudes completas para las simulaciones en curso. Todas las comparaciones de una misma operación usan la misma semilla.
+
 ## v0.1.24 Beta
 
 - Batch comprueba las competencias con armas cuerpo a cuerpo y los talentos de cada configuración. Empuñadura de titán habilita las armas compatibles en la mano secundaria y Mejora requiere Doble empuñadura para usar un arma en esa ranura.
