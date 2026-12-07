@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.16 Beta
+
+- Simulation, Batch and EP keep a worker busy until its job ends and release progress callbacks when it finishes.
+- A failed WebAssembly load now reports an error. The next request can start a fresh worker without reloading the page.
+- Added three-mode regression coverage for the Retribution Paladin Tier 8 set bonuses.
+
 ## v0.1.15 Beta
 
 - Refreshing Living Bomb no longer triggers an early explosion.

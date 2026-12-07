@@ -568,16 +568,15 @@ function wasmready() {
 }
 
 const go = new Go();
-let mod, inst;
 
-WebAssembly.instantiateStreaming(fetch("lib.wasm"), go.importObject).then(
-	async result => {
-		mod = result.module;
-		inst = result.instance;
-		// console.log("loading wasm...")
-		await go.run(inst);
-	}
-);
+WebAssembly.instantiateStreaming(fetch("lib.wasm"), go.importObject)
+	.then(async ({ instance }) => {
+		await go.run(instance);
+		postMessage({ msg: "fatal", error: "The WebAssembly engine stopped." });
+	})
+	.catch(error => {
+		postMessage({ msg: "fatal", error: "The WebAssembly engine could not start: " + error.message });
+	});
 
 var workerID = "";
 

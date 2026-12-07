@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.16 Beta
+
+- Simulación, Batch y EP mantienen el worker ocupado hasta terminar y liberan las funciones de progreso al recibir el resultado.
+- Un fallo al cargar WebAssembly muestra un error. La siguiente solicitud puede iniciar otro worker sin recargar la página.
+- Nueva regresión del conjunto T8 de Paladín Reprensión en los tres modos.
+
 ## v0.1.15 Beta
 
 - Volver a aplicar Bomba viva ya no provoca una explosión anticipada.
