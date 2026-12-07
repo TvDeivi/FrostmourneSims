@@ -1,5 +1,9 @@
 # Historial de FrostmourneSims
 
+## v0.1.23 Beta
+
+- Batch exige dos entradas de inventario para comparar un arma en ambas manos y aplica la restricción de equipo único a las familias de armas de Frostmourne.
+
 ## v0.1.22 Beta
 
 - Los intervalos de EP se expresan en unidades del peso de referencia seleccionado. La referencia equivale exactamente a 1 EP.

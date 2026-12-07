@@ -1,5 +1,9 @@
 # FrostmourneSims changelog
 
+## v0.1.23 Beta
+
+- Batch requires two inventory entries to compare a weapon in both hands and respects unique-equipped weapon families in Frostmourne.
+
 ## v0.1.22 Beta
 
 - EP intervals use the selected reference weight as their scale. The reference itself is exactly 1 EP.
