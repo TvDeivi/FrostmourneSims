@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.28 Beta
+
+- Los efectos de los conjuntos Puños de furia y Hojas gemelas de Azzinoth se activan al completar el conjunto y se desactivan al cambiar a otra arma. Azzinoth conserva su cooldown interno.
+- Los efectos activos de Rabiar recalculan su penalización de armadura al cambiar de arma y conservan el poder de ataque y la expiración de cada mano.
+- Batch usa un orden estable de candidatos y respeta el paralelismo de Go configurado. Los ataques automáticos del guerrero funcionan sin APL.
+
 ## v0.1.27 Beta
 
 - Fuego solar y Escarcha de alma aplican su poder con hechizos por escuela mientras están equipadas las armas encantadas.

@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.28 Beta
+
+- Fists of Fury and Twin Blades of Azzinoth turn their set effects on and off as weapons change. Azzinoth keeps its running internal cooldown.
+- Active Berserking buffs recalculate their armor penalty after a weapon swap. Their attack power and separate expiration times are preserved.
+- Batch uses a stable candidate order and honors the configured Go parallelism. Warrior auto-attacks can run without an APL.
+
 ## v0.1.27 Beta
 
 - Sunfire and Soulfrost grant their school-specific spell power only while the enchanted weapons are equipped.
