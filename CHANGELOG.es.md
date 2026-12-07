@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.29 Beta
+
+- Las val'kyr de Nibelung se preparan cuando está equipado el bastón normal o heroico. Ambas versiones conservan sus hechizos y parámetros.
+- Nueva regresión para cambios de conjunto de armas con Piedra rúnica de Mjolnir y Rabiar activos.
+
 ## v0.1.28 Beta
 
 - Los efectos de los conjuntos Puños de furia y Hojas gemelas de Azzinoth se activan al completar el conjunto y se desactivan al cambiar a otra arma. Azzinoth conserva su cooldown interno.

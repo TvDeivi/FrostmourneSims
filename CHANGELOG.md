@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.29 Beta
+
+- Nibelung's Val'kyr pool is created only when the normal or heroic staff is equipped. Both versions retain their existing spells and effect parameters.
+- Added a regression covering weapon set swaps while Mjolnir Runestone and Berserking are active.
+
 ## v0.1.28 Beta
 
 - Fists of Fury and Twin Blades of Azzinoth turn their set effects on and off as weapons change. Azzinoth keeps its running internal cooldown.
