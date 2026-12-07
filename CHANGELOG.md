@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.14 Beta
+
+- Equipment and Batch share the Live availability rules. A variant confirmed unavailable in Live can be excluded from selection while imported gear and saved sets retain the exact ID.
+- A family with no equipped or remembered preference favors a variant observed on Frostmourne. Both Meteorite Whetstone IDs are present in the Live client and remain selectable.
+
 ## v0.1.13 Beta
 
 - The equipment picker remembers the last variant used in each item family for the current character and configuration. Filtered preferences require an explicit choice before equipping a different variant.

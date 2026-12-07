@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.14 Beta
+
+- El equipo y Batch comparten las reglas de disponibilidad de Live. Si se confirma que una variante está ausente de Live, puede excluirse del selector y conservar su ID exacto en personajes importados y equipos guardados.
+- Cuando no hay una variante equipada o recordada, el selector prioriza una variante observada en Frostmourne. Los dos IDs de Meteorite Whetstone constan en el cliente Live y siguen disponibles.
+
 ## v0.1.13 Beta
 
 - El selector recuerda la última variante de cada familia para el personaje y la configuración actuales. Si un filtro la oculta, exige elegir explícitamente otra variante.
