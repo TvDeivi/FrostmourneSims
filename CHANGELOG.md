@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.27 Beta
+
+- Sunfire and Soulfrost grant their school-specific spell power only while the enchanted weapons are equipped.
+- Hand-aware weapon enchants use one handler for both hands. Berserking keeps its separate per-hand buffs.
+
 ## v0.1.26 Beta
 
 - Saving and reloading settings preserves Strength as an EP reference.

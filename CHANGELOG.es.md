@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.27 Beta
+
+- Fuego solar y Escarcha de alma aplican su poder con hechizos por escuela mientras están equipadas las armas encantadas.
+- Los encantamientos que controlan cada mano comparten un controlador. Rabiar conserva sus efectos separados por mano.
+
 ## v0.1.26 Beta
 
 - Guardar y recargar la configuración conserva Fuerza como referencia de EP.
