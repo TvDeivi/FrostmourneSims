@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.18 Beta
+
+- Simulate, Batch and EP can stop active simulations. A new run can start without reloading the page.
+- Brain Freeze lasts 15 seconds and is consumed by the empowered cast. A projectile already in flight cannot spend it.
+- Added Tier 8 regression cases for Terrorblade energy and Rupture, and Worldbreaker damage bonuses with Flametongue.
+
 ## v0.1.17 Beta
 
 - Shadow Priest’s Twisted Faith and Glyph of Mind Flay check the actual target’s Shadow Word: Pain. The bonus no longer stacks across multiple targets. Mind Blast only triggers Replenishment on a successful hit against a target with your Vampiric Touch.

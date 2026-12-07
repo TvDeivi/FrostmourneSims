@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.18 Beta
+
+- Simulate, Batch y EP permiten detener las simulaciones activas y volver a ejecutarlas sin recargar la página.
+- Congelación cerebral dura 15 segundos y se consume con el lanzamiento potenciado. Un proyectil que ya está en vuelo no puede gastarla.
+- Nuevas regresiones de los bonus T8 de energía y Ruptura de Hoja del Terror y de daño de Rompemundos con Lengua de Fuego.
+
 ## v0.1.17 Beta
 
 - Fe retorcida y el Glifo de Tortura mental comprueban Palabra de sombras: dolor en el objetivo del hechizo. El bono deja de acumularse entre objetivos. Explosión mental activa Reposición solo si impacta a un objetivo con tu Toque vampírico.
