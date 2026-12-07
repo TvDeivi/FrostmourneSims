@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.19 Beta
+
+- El Glifo de Punición solo aumenta el daño si el objetivo de Punición está afectado por Fuego Sagrado.
+- Nuevas regresiones de Fuego Sagrado con varios objetivos y del valor de bloqueo que otorga el T8 de Paladín Protección.
+
 ## v0.1.18 Beta
 
 - Simulate, Batch y EP permiten detener las simulaciones activas y volver a ejecutarlas sin recargar la página.

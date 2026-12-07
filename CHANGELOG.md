@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.19 Beta
+
+- Glyph of Smite grants its bonus only against the target affected by Holy Fire.
+- Added regression coverage for Holy Fire across multiple targets and for the Protection Paladin Tier 8 block-value bonus.
+
 ## v0.1.18 Beta
 
 - Simulate, Batch and EP can stop active simulations. A new run can start without reloading the page.
