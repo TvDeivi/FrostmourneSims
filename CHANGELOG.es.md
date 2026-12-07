@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.22 Beta
+
+- Los intervalos de EP se expresan en unidades del peso de referencia seleccionado. La referencia equivale exactamente a 1 EP.
+- Los pesos de estadísticas muestran la incertidumbre de las simulaciones emparejadas. Cruzar un cap con la misma respuesta entre semillas deja de ensanchar artificialmente el intervalo.
+- Batch detiene la generación de combinaciones de equipo al cancelar. Las solicitudes que exceden el límite existente devuelven un error.
+
 ## v0.1.21 Beta
 
 - Doomhammer puede activarse al equiparlo mediante un cambio de armas. Los pulsos de Choque de llamas dejan de activarlo mientras se usa otra arma.

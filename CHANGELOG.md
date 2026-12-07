@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.22 Beta
+
+- EP intervals use the selected reference weight as their scale. The reference itself is exactly 1 EP.
+- Stat weights show uncertainty across paired simulations. Crossing a stat cap with the same response across seeds does not artificially widen the interval.
+- Batch stops generating equipment combinations when cancelled. Requests above the existing combination limit return an error.
+
 ## v0.1.21 Beta
 
 - Doomhammer can trigger after equipping it through a weapon swap. Flame Shock ticks can no longer trigger it while another weapon is equipped.
