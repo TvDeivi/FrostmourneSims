@@ -1,5 +1,12 @@
 # Historial de FrostmourneSims
 
+## v0.1.20 Beta
+
+- Golpe de tormenta comprueba los procs de las dos armas cuando ambas impactan. La tirada inicial deja de generar una oportunidad extra.
+- Corrupción ignora el crítico al calcular pulsos y renovaciones sin Pandemia. Las canalizaciones pueden ejecutarse sin APL.
+- Algalon cambia de plano al tanque con el quinto Golpe de fase aunque no se haya configurado un tanque de reserva.
+- Nuevas regresiones de poder rúnico, Corrupción, Drenar alma, Palabra de sombras: dolor y Arma vorágine.
+
 ## v0.1.19 Beta
 
 - El Glifo de Punición solo aumenta el daño si el objetivo de Punición está afectado por Fuego Sagrado.

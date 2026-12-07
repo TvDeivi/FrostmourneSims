@@ -1,5 +1,12 @@
 # FrostmourneSims changelog
 
+## v0.1.20 Beta
+
+- Stormstrike resolves two weapon-hit proc checks when both weapons connect. Its initial hit check no longer generates an extra proc attempt.
+- Corruption ignores critical strike when estimating ticks or refreshes without Pandemic. Channels can run without an APL.
+- Algalon phases the tank on the fifth Phase Punch even when a reserve tank is absent from the simulation.
+- Added fixed-seed runic power, Corruption, Drain Soul, Shadow Word: Pain and Maelstrom Weapon regression checks.
+
 ## v0.1.19 Beta
 
 - Glyph of Smite grants its bonus only against the target affected by Holy Fire.
