@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.30 Beta
+
+- Batch y los pesos de estadísticas generan las métricas que utilizan sus comparaciones. El indicador de progreso lee directamente el DPS y HPS acumulados.
+- Simulate conserva el detalle del combate. Batch y Simulate devuelven las mismas métricas resumidas y muestras por iteración con equipo y semilla iguales.
+
 ## v0.1.29 Beta
 
 - Las val'kyr de Nibelung se preparan cuando está equipado el bastón normal o heroico. Ambas versiones conservan sus hechizos y parámetros.

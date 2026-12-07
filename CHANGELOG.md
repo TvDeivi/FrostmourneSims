@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.30 Beta
+
+- Batch and stat weights generate only the metrics their comparisons use. Simulation progress reads running DPS and HPS directly.
+- Detailed Simulate results remain available. Batch and Simulate produce identical summary metrics and per-iteration samples for the same equipment and seed.
+
 ## v0.1.29 Beta
 
 - Nibelung's Val'kyr pool is created only when the normal or heroic staff is equipped. Both versions retain their existing spells and effect parameters.
