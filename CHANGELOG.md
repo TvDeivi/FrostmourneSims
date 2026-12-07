@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.15 Beta
+
+- Refreshing Living Bomb no longer triggers an early explosion.
+- Sweeping Strikes lasts 30 seconds. Copied hits apply the secondary target’s armor once and no longer create misplaced cast counts.
+- Added a Survival Hunter regression for Lock and Load’s two free shots and shared cooldown.
+
 ## v0.1.14 Beta
 
 - Equipment and Batch share the Live availability rules. A variant confirmed unavailable in Live can be excluded from selection while imported gear and saved sets retain the exact ID.

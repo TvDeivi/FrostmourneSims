@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.15 Beta
+
+- Volver a aplicar Bomba viva ya no provoca una explosión anticipada.
+- Golpes de barrido dura 30 segundos. El golpe copiado aplica una sola vez la armadura del objetivo secundario y se registra sin alterar el recuento de lanzamientos.
+- Nueva regresión para los dos disparos gratuitos y la recarga compartida de Bloquear y cargar del Cazador Supervivencia.
+
 ## v0.1.14 Beta
 
 - El equipo y Batch comparten las reglas de disponibilidad de Live. Si se confirma que una variante está ausente de Live, puede excluirse del selector y conservar su ID exacto en personajes importados y equipos guardados.
