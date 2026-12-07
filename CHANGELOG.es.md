@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.24 Beta
+
+- Batch comprueba las competencias con armas cuerpo a cuerpo y los talentos de cada configuración. Empuñadura de titán habilita las armas compatibles en la mano secundaria y Mejora requiere Doble empuñadura para usar un arma en esa ranura.
+- La simulación conserva las posiciones exactas de la mano secundaria, los anillos y los abalorios cuando la primera ranura está vacía.
+- La importación de bolsas conserva las posiciones de las gemas, traduce los alias de encantamiento al ID de efecto y avisa cuando faltan datos o son incompatibles.
+
 ## v0.1.23 Beta
 
 - Batch exige dos entradas de inventario para comparar un arma en ambas manos y aplica la restricción de equipo único a las familias de armas de Frostmourne.

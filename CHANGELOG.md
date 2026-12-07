@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.24 Beta
+
+- Batch checks melee weapon proficiencies and the talents of each compared build. Titan's Grip permits eligible weapons in the off hand, and Enhancement requires Dual Wield to use a weapon there.
+- Simulations keep exact off-hand, ring and trinket slots when the corresponding first slot is empty.
+- Bag import preserves socket positions, resolves enchant aliases to their effect IDs and reports entries with missing or incompatible data.
+
 ## v0.1.23 Beta
 
 - Batch requires two inventory entries to compare a weapon in both hands and respects unique-equipped weapon families in Frostmourne.
