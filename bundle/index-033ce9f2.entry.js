@@ -1,1 +1,0 @@
-import"./index-27a6b667.chunk.js";import{S as s,T as e}from"./detailed_results-5560eed6.chunk.js";import{S as i,P as n}from"./individual_sim_ui-ccb16a13.chunk.js";import{R as t}from"./sim-88bfb730.chunk.js";import"./community_presets-530cc381.chunk.js";const o=new i,r=new n(s.SpecRestorationDruid,o);o.raid.setPlayer(e.nextEventID(),0,r),new t(document.body,r);

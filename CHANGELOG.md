@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.26 Beta
+
+- Saving and reloading settings preserves Strength as an EP reference.
+- Weapon swaps re-evaluate meta gems, including their socket bonus, passive stats, critical multipliers and existing proc eligibility. Each iteration starts with the original equipment and stats.
+- Weapon damage enchants apply to the currently equipped weapon. Batch deduplicates empty trailing gem sockets while preserving occupied positions.
+
 ## v0.1.25 Beta
 
 - Batch evaluates meta gem activation for each equipment set and checks known sockets, unique gems, Jewelcrafting and profession-exclusive enchants.

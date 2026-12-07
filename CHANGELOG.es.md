@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.26 Beta
+
+- Guardar y recargar la configuración conserva Fuerza como referencia de EP.
+- Los cambios de arma reevalúan la gema meta, el bonus de ranura, las estadísticas pasivas, los multiplicadores críticos y la activación de sus procs existentes. Cada iteración recupera el equipo y las estadísticas iniciales.
+- Los encantamientos de daño de arma se aplican al arma equipada. Batch deduplica las ranuras vacías al final sin perder la posición de las gemas instaladas.
+
 ## v0.1.25 Beta
 
 - Batch evalúa la activación de la gema meta para cada equipo y comprueba ranuras, gemas únicas, joyería y encantamientos exclusivos de profesiones cuando el catálogo los identifica.
