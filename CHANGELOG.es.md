@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.13 Beta
+
+- El selector recuerda la última variante de cada familia para el personaje y la configuración actuales. Si un filtro la oculta, exige elegir explícitamente otra variante.
+- Los equipos guardados y las importaciones conservan sus IDs exactos, incluidos los objetos del catálogo complementario.
+- Gracias a UltimateScrumMaster por identificar el problema y proponer la solución. [Issue #1](https://github.com/TvDeivi/FrostmourneSims/issues/1)
+
 ## v0.1.12 Beta
 
 - El cambio de armas retira y restaura la mano izquierda cuando uno de los equipos deja la ranura vacía. Los cambios de estadísticas se calculan sobre las ranuras que realmente se intercambian.

@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.13 Beta
+
+- The equipment picker remembers the last variant used in each item family for the current character and configuration. Filtered preferences require an explicit choice before equipping a different variant.
+- Saved and imported configurations keep exact item IDs, including items loaded from the supplemental catalogue.
+- Thanks to UltimateScrumMaster for identifying the issue and proposing the fix. [Issue #1](https://github.com/TvDeivi/FrostmourneSims/issues/1)
+
 ## v0.1.12 Beta
 
 - Weapon swaps correctly remove and restore off-hand items when either equipment set leaves that slot empty. Stat deltas use the same set of affected slots as the swap.
