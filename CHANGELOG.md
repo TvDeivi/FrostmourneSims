@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.17 Beta
+
+- Shadow Priest’s Twisted Faith and Glyph of Mind Flay check the actual target’s Shadow Word: Pain. The bonus no longer stacks across multiple targets. Mind Blast only triggers Replenishment on a successful hit against a target with your Vampiric Touch.
+- Runs with an automatic seed retain that seed across iterations. Explicit seeds continue to reproduce the same results.
+- Added Hodir regression coverage for Starlight, Storm Power and Singed in both raid sizes.
+
 ## v0.1.16 Beta
 
 - Simulation, Batch and EP keep a worker busy until its job ends and release progress callbacks when it finishes.

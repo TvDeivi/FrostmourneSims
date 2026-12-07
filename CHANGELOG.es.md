@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.17 Beta
+
+- Fe retorcida y el Glifo de Tortura mental comprueban Palabra de sombras: dolor en el objetivo del hechizo. El bono deja de acumularse entre objetivos. Explosión mental activa Reposición solo si impacta a un objetivo con tu Toque vampírico.
+- Las simulaciones con semilla automática la conservan entre iteraciones. Las semillas explícitas siguen produciendo resultados reproducibles.
+- Nueva regresión de Luz estelar, Poder de tormenta y Chamuscado de Hodir en ambos tamaños de banda.
+
 ## v0.1.16 Beta
 
 - Simulación, Batch y EP mantienen el worker ocupado hasta terminar y liberan las funciones de progreso al recibir el resultado.
