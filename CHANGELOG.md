@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.33 Beta
+
+- 80 Upgrades and Wowhead Gear Planner imports load the supplemental local catalog before validating equipment.
+- 80 Upgrades imports preserve empty sockets. Wowhead imports preserve exact slots, including the second trinket slot.
+- Uploading a settings file replaces text already entered in the import dialog. Import errors appear in that dialog's normal error flow.
+
 ## v0.1.32 Beta
 
 - Batch and enchant comparisons show paired 90% intervals against equipped gear. Small differences are marked inconclusive when the interval includes zero, and Fast Mode results are marked as screening.

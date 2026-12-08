@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.33 Beta
+
+- Los importadores de 80 Upgrades y Wowhead Gear Planner cargan el catálogo local complementario antes de validar el equipo.
+- 80 Upgrades conserva las ranuras de gema vacías. Wowhead conserva las ranuras exactas del equipo, incluida la del segundo abalorio.
+- Al cargar un archivo se sustituye el texto ya escrito en la ventana de importación. Los fallos se muestran como errores de importación.
+
 ## v0.1.32 Beta
 
 - Batch y las comparaciones de encantamientos muestran intervalos emparejados del 90 % respecto al equipo actual. Cuando el intervalo incluye cero, el resultado se marca como no concluyente. El modo rápido identifica sus resultados como preliminares.
