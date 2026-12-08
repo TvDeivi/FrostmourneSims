@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.31 Beta
+
+- Batch y EP reutilizan un catálogo de equipo de solo lectura por solicitud, reduciendo el trabajo de preparación y las asignaciones de memoria.
+- Los objetos equipados, las gemas, los encantamientos y los efectos temporales mantienen su estado por simulación. Se conservan los IDs exactos y los resultados con semilla fija.
+
 ## v0.1.30 Beta
 
 - Batch y los pesos de estadísticas generan las métricas que utilizan sus comparaciones. El indicador de progreso lee directamente el DPS y HPS acumulados.

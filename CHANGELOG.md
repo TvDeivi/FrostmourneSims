@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.31 Beta
+
+- Batch and stat weights reuse one read-only equipment catalog per request, reducing preparation and allocations.
+- Equipped items, gems, enchants, and temporary effects keep their own simulation state. Exact item IDs and fixed-seed results are preserved.
+
 ## v0.1.30 Beta
 
 - Batch and stat weights generate only the metrics their comparisons use. Simulation progress reads running DPS and HPS directly.
