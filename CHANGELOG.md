@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.38 Beta
+
+- Thunderfury applies each bounce debuff to the target it hits. Thunderfury and Shadowmourne only generate new procs while equipped, including when equipped from the alternate weapon set.
+- Ashtongue Talisman of Lethality now uses the combo points actually spent by the finisher.
+- The gear picker and equipment diagnostics flag missing, partial and unconfirmed effects. The audit adds functional coverage for legendary weapons, special-effect weapons and trinkets.
+
 ## v0.1.37 Beta
 
 - Restored missing effects on 21 exact Epic and Ascended trinket IDs across 14 families. Each variant keeps its own item and spell links, and inherited proc rules remain estimated.

@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.38 Beta
+
+- Thunderfury aplica el perjuicio de cada rebote al objetivo acertado. Thunderfury y Shadowmourne solo generan nuevos procs mientras están equipadas, también al equiparlas desde el conjunto alternativo.
+- Ashtongue Talisman of Lethality usa los puntos de combo que gasta el remate.
+- El selector y el diagnóstico de equipo señalan efectos sin simular, parciales y sin confirmar. La auditoría amplía la cobertura funcional de armas legendarias, armas con efectos especiales y abalorios.
+
 ## v0.1.37 Beta
 
 - Recuperados efectos omitidos en 21 IDs exactos de abalorios Epic y Ascended de 14 familias. Cada variante conserva sus asociaciones de objeto y hechizo. Las reglas de proc heredadas siguen marcadas como estimadas.

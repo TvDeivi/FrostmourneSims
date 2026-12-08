@@ -1,0 +1,1 @@
+import"./index-27a6b667.chunk.js";import{S as e,T as n}from"./detailed_results-7510b6c4.chunk.js";import{S as i,P as s}from"./individual_sim_ui-fb8b3c88.chunk.js";import{H as a}from"./sim-59b49292.chunk.js";const o=new i,t=new s(e.SpecHolyPaladin,o);t.enableHealing(),o.raid.setPlayer(n.nextEventID(),0,t),new a(document.body,t);
