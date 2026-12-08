@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.35 Beta
+
+- Black Magic expiration now retimes an in-progress auto-attack at the buff deadline.
+- Added regressions for Black Magic with two enchanted weapons and for independent expiration of an activated trinket, a stacking trinket, and an enchant proc.
+
 ## v0.1.34 Beta
 
 - Simulate, Batch, and stat weights enforce known profession requirements for equipped items, enchants, and gems, including alternate weapons. The Live cache supplied requirements for 48 exact item IDs.

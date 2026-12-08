@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.35 Beta
+
+- Magia negra recalcula el siguiente ataque automático en el instante en que caduca la celeridad.
+- Añadidas regresiones con dos armas encantadas y para la caducidad independiente de un abalorio de activación manual, un abalorio acumulativo y un proc de encantamiento.
+
 ## v0.1.34 Beta
 
 - Simulate, Batch y EP comprueban los requisitos conocidos de profesión de objetos, encantamientos y gemas, incluidas las armas alternativas. La caché Live aportó los requisitos de 48 IDs exactos.
