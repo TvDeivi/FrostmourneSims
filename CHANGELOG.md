@@ -1,5 +1,12 @@
 # FrostmourneSims changelog
 
+## v0.1.34 Beta
+
+- Simulate, Batch, and stat weights enforce known profession requirements for equipped items, enchants, and gems, including alternate weapons. The Live cache supplied requirements for 48 exact item IDs.
+- Batch accounts for the number of tested candidates before highlighting a difference. Fast Mode remains preliminary.
+- The default Feral Tank setup now selects Blacksmithing for its extra wrist socket.
+- Imports wait for saved settings to finish loading, so an import made as the page opens is preserved.
+
 ## v0.1.33 Beta
 
 - 80 Upgrades and Wowhead Gear Planner imports load the supplemental local catalog before validating equipment.

@@ -1,5 +1,12 @@
 # Historial de FrostmourneSims
 
+## v0.1.34 Beta
+
+- Simulate, Batch y EP comprueban los requisitos conocidos de profesión de objetos, encantamientos y gemas, incluidas las armas alternativas. La caché Live aportó los requisitos de 48 IDs exactos.
+- Batch tiene en cuenta cuántos candidatos se compararon antes de destacar una diferencia. El modo rápido conserva el aviso de resultados preliminares.
+- La configuración inicial de Druida Feral tanque selecciona Herrería para su ranura adicional de muñeca.
+- Las importaciones esperan a que termine de cargar la configuración guardada para conservar un personaje importado nada más abrir la página.
+
 ## v0.1.33 Beta
 
 - Los importadores de 80 Upgrades y Wowhead Gear Planner cargan el catálogo local complementario antes de validar el equipo.
