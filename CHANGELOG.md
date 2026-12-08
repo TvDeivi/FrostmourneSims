@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.36 Beta
+
+- Nibelung now reacts to the exact staff in the active weapon set, preserves already summoned guardians, and can summon guardians for Smite priests. Normal and Heroic Smite use separate spell IDs.
+- Armata's extra strike no longer consumes a roll for the effect that generated it.
+- Added an item-by-item weapon and trinket audit and directed checks for Nibelung, Armata, Shadowmourne and Val’anyr. Inherited trigger and cooldown parameters remain estimated.
+
 ## v0.1.35 Beta
 
 - Black Magic expiration now retimes an in-progress auto-attack at the buff deadline.

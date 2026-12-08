@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.36 Beta
+
+- Nibelung responde al ID exacto del bastón activo, conserva los guardianes ya invocados y permite invocarlos al Sacerdote Punición. Las versiones normal y heroica usan distintos IDs de hechizo.
+- El golpe extra de Armata deja de consumir una tirada del efecto que lo generó.
+- Añadidos un inventario por ID de armas y abalorios y pruebas dirigidas de Nibelung, Armata, Shadowmourne y Val’anyr. Los disparadores y las recargas heredados siguen identificados como estimados.
+
 ## v0.1.35 Beta
 
 - Magia negra recalcula el siguiente ataque automático en el instante en que caduca la celeridad.
