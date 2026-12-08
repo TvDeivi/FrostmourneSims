@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.40 Beta
+
+- Restaurados 18 efectos de abalorios mediante vínculos exactos entre objeto y hechizo de Frostmourne, incluidas variantes Epic de la Fiesta de la Cerveza. Los disparadores y las recargas estimados conservan su clasificación.
+- Restaurado poder de ataque, poder de ataque a distancia o poder con hechizos permanente y verificado en 77 fichas de arma. Se mantienen los IDs exactos.
+- Los procs de daño del manejador común aciertan al objetivo que los desencadenó. Añadidas pruebas dirigidas y una auditoría de armas legendarias, armas con efectos y abalorios por ID.
+
 ## v0.1.39 Beta
 
 - Thunderfury aplica al objetivo principal la ralentización de ataques documentada en el cliente. Comparte la categoría de ralentizaciones no acumulables.

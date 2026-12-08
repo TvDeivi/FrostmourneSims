@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.40 Beta
+
+- Restored 18 trinket effects using exact Frostmourne item and spell links, including Brewfest Epic variants. Estimated triggers and cooldowns retain their evidence labels.
+- Restored verified permanent attack power, ranged attack power or spell power on 77 weapon records, without changing their IDs.
+- Damage procs that use the shared damage handler now hit the target that triggered them. Added directed tests and an item-level audit of legendary, weapon and trinket effects.
+
 ## v0.1.39 Beta
 
 - Thunderfury applies the client-documented attack slow to its primary target. It shares the existing non-stacking slow category.
