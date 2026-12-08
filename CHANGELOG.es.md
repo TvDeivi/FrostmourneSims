@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.32 Beta
+
+- Batch y las comparaciones de encantamientos muestran intervalos emparejados del 90 % respecto al equipo actual. Cuando el intervalo incluye cero, el resultado se marca como no concluyente. El modo rápido identifica sus resultados como preliminares.
+- Las páginas publicadas versionan las solicitudes del worker y WebAssembly para evitar que la interfaz nueva cargue un motor anterior de la caché.
+- Drenaje de sangre deja de generar cargas al retirar la última arma encantada. Las cargas existentes de Reserva de sangre y la recarga interna mantienen sus tiempos.
+
 ## v0.1.31 Beta
 
 - Batch y EP reutilizan un catálogo de equipo de solo lectura por solicitud, reduciendo el trabajo de preparación y las asignaciones de memoria.

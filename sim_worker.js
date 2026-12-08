@@ -569,7 +569,10 @@ function wasmready() {
 
 const go = new Go();
 
-WebAssembly.instantiateStreaming(fetch("lib.wasm"), go.importObject)
+// The release page supplies a cache key for this worker and its engine.
+const wasmURL = new URL("lib.wasm", self.location.href);
+wasmURL.search = self.location.search;
+WebAssembly.instantiateStreaming(fetch(wasmURL, { cache: wasmURL.search ? "default" : "no-cache" }), go.importObject)
 	.then(async ({ instance }) => {
 		await go.run(instance);
 		postMessage({ msg: "fatal", error: "The WebAssembly engine stopped." });

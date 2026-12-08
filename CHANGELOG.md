@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.32 Beta
+
+- Batch and enchant comparisons show paired 90% intervals against equipped gear. Small differences are marked inconclusive when the interval includes zero, and Fast Mode results are marked as screening.
+- Published pages version their worker and WebAssembly requests to avoid mixing the new interface with a cached engine.
+- Blood Draining stops gaining stacks when the last enchanted weapon is removed. Existing Blood Reserve stacks and the internal cooldown follow their original timers.
+
 ## v0.1.31 Beta
 
 - Batch and stat weights reuse one read-only equipment catalog per request, reducing preparation and allocations.
