@@ -1,1 +1,0 @@
-import"./index-27a6b667.chunk.js";import{S as e,T as n}from"./detailed_results-432b134c.chunk.js";import{S as i,P as s}from"./individual_sim_ui-5705e049.chunk.js";import{T as a}from"./sim-0f68494d.chunk.js";const t=new i,m=new s(e.SpecTankDeathknight,t);m.enableHealing(),t.raid.setPlayer(n.nextEventID(),0,m),new a(document.body,m);

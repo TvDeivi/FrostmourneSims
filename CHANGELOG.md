@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.37 Beta
+
+- Restored missing effects on 21 exact Epic and Ascended trinket IDs across 14 families. Each variant keeps its own item and spell links, and inherited proc rules remain estimated.
+- Custom auras use names and icon identifiers from the local client data. The gear picker shows Epic and Ascended ranks and keeps items with unconfirmed phases visible under the phase filter.
+- Thanks to UltimateScrumMaster for documenting the missing trinket effects and related interface bugs in issue #2.
+
 ## v0.1.36 Beta
 
 - Nibelung now reacts to the exact staff in the active weapon set, preserves already summoned guardians, and can summon guardians for Smite priests. Normal and Heroic Smite use separate spell IDs.

@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.37 Beta
+
+- Recuperados efectos omitidos en 21 IDs exactos de abalorios Epic y Ascended de 14 familias. Cada variante conserva sus asociaciones de objeto y hechizo. Las reglas de proc heredadas siguen marcadas como estimadas.
+- Las auras personalizadas usan nombres e identificadores de icono de los datos locales del cliente. El selector muestra los rangos Epic y Ascended y mantiene visibles los objetos con fase sin confirmar al aplicar el filtro.
+- Gracias a UltimateScrumMaster por documentar los efectos omitidos y los fallos de interfaz relacionados en la incidencia #2.
+
 ## v0.1.36 Beta
 
 - Nibelung responde al ID exacto del bastón activo, conserva los guardianes ya invocados y permite invocarlos al Sacerdote Punición. Las versiones normal y heroica usan distintos IDs de hechizo.
