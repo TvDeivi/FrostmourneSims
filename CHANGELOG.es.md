@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.39 Beta
+
+- Thunderfury aplica al objetivo principal la ralentización de ataques documentada en el cliente. Comparte la categoría de ralentizaciones no acumulables.
+- Cambiar de arma a distancia recalcula el daño directo y normalizado de la munición del Cazador. La excepción de Thori’dal solo se aplica mientras está equipado.
+- Las especializaciones raciales de armas de fuego del Enano y de arcos del Trol actualizan el crítico a distancia al cambiar de arma. Cada iteración restaura el arma y el bonus originales.
+
 ## v0.1.38 Beta
 
 - Thunderfury aplica el perjuicio de cada rebote al objetivo acertado. Thunderfury y Shadowmourne solo generan nuevos procs mientras están equipadas, también al equiparlas desde el conjunto alternativo.

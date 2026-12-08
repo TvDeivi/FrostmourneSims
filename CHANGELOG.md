@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.39 Beta
+
+- Thunderfury applies the client-documented attack slow to its primary target. It shares the existing non-stacking slow category.
+- Changing the ranged weapon recalculates both raw and normalized Hunter ammo damage. Thori’dal uses its own ammo rule only while equipped.
+- Dwarf gun and Troll bow specialization update ranged critical strike when swapping weapons. New iterations restore the original weapon and bonus.
+
 ## v0.1.38 Beta
 
 - Thunderfury applies each bounce debuff to the target it hits. Thunderfury and Shadowmourne only generate new procs while equipped, including when equipped from the alternate weapon set.
