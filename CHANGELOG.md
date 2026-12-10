@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.42 Beta
+
+- Added 370 exact-ID Epic raid upgrades across stages +1 through +5 with Live client data. Checked 20 existing records and corroborated nine previously estimated records.
+- Updated the engine with 80 item-specific trinket and relic profiles, including Illustration of the Dragon Soul, Dying Curse, Grim Toll and Mark of Norgannon. Estimated proc rules are identified separately.
+- Thirty captured upgrades remain disabled pending effect validation. Ascended II and III are outside this update.
+
 ## v0.1.41 Beta
 
 - Raid upgrade families now follow the Live client’s item-ID and stage table.

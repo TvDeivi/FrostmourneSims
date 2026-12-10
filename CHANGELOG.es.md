@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.42 Beta
+
+- Incorporadas 370 mejoras Epic de banda de +1 a +5 con sus IDs exactos y datos del cliente Live. Revisadas 20 fichas existentes, incluidas nueve que pasan de estimadas a corroboradas.
+- Actualizado el motor con 80 perfiles de abalorios y reliquias por ID, entre ellos Ilustración del Alma de Dragón, Maldición de muerte, Tañido siniestro y Marca de Norgannon. Las reglas estimadas de activación siguen identificadas.
+- Treinta mejoras capturadas permanecen deshabilitadas hasta validar sus efectos. Ascended II y III quedan fuera de esta actualización.
+
 ## v0.1.41 Beta
 
 - Las familias de mejoras de banda utilizan la tabla de IDs y etapas del cliente Live.
