@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.43 Beta
+
+- Actualizados los enlaces de inicio y del simulador para usar GitHub y las incidencias de FrostmourneSims, incluidos los informes de fallos.
+- Retirado el enlace a Discord y añadido el monograma oficial de PayPal con el texto «Support the project». Los enlaces del proyecto tienen tooltips en inglés y se abren de forma segura en una pestaña nueva.
+- Conservados los créditos de WoWSims, la licencia MIT y el acceso identificado a sus descargas de escritorio Classic.
+
 ## v0.1.42 Beta
 
 - Incorporadas 370 mejoras Epic de banda de +1 a +5 con sus IDs exactos y datos del cliente Live. Revisadas 20 fichas existentes, incluidas nueve que pasan de estimadas a corroboradas.

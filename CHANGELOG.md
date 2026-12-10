@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.43 Beta
+
+- Updated the homepage and simulator links to use FrostmourneSims on GitHub and its issue tracker, including crash reports.
+- Removed the Discord link and added the official PayPal monogram and “Support the project”. Project links have English tooltips and open securely in a new tab.
+- Kept the original WoWSims credits, MIT license and clearly labeled Classic desktop downloads.
+
 ## v0.1.42 Beta
 
 - Added 370 exact-ID Epic raid upgrades across stages +1 through +5 with Live client data. Checked 20 existing records and corroborated nine previously estimated records.

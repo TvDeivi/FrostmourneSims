@@ -1,1 +1,0 @@
-import"./index-27a6b667.chunk.js";import{S as e,T as n}from"./detailed_results-898b66ee.chunk.js";import{S as s,P as a}from"./individual_sim_ui-108055d9.chunk.js";import{E as t}from"./sim-8ba9d5b0.chunk.js";import"./totem_inputs-436a36ae.chunk.js";const i=new s,m=new a(e.SpecElementalShaman,i);i.raid.setPlayer(n.nextEventID(),0,m),new t(document.body,m);
