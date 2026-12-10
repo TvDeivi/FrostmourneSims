@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.41 Beta
+
+- Las familias de mejoras de banda utilizan la tabla de IDs y etapas del cliente Live.
+- Ambos selectores muestran deshabilitadas las mejoras con datos pendientes. Estas mejoras no se pueden equipar ni simular.
+- Añadidas regresiones para los IDs exactos de `/fme`. Si falta la ficha de una mejora, el importador indica su ID y conserva el equipo anterior.
+
 ## v0.1.40 Beta
 
 - Restaurados 18 efectos de abalorios mediante vínculos exactos entre objeto y hechizo de Frostmourne, incluidas variantes Epic de la Fiesta de la Cerveza. Los disparadores y las recargas estimados conservan su clasificación.

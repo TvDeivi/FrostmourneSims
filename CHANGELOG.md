@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.41 Beta
+
+- Raid upgrade families now follow the Live client’s item-ID and stage table.
+- Both gear selectors show known upgrades whose data is pending as disabled options. These upgrades cannot be equipped or simulated.
+- Added regression coverage for exact `/fme` IDs. When an upgrade’s item data is missing, the importer reports its ID and preserves the existing gear.
+
 ## v0.1.40 Beta
 
 - Restored 18 trinket effects using exact Frostmourne item and spell links, including Brewfest Epic variants. Estimated triggers and cooldowns retain their evidence labels.
