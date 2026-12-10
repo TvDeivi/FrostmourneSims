@@ -4,8 +4,8 @@
   "revision": "72c7872",
   "sha256": {
     "lib.wasm": "295a08c897ff2c6c44b7d011e7fd4a0936a95403ebadb35fd2a4f57ee47b4549",
-    "assets/database/db.json": "f3eedb14b39e56f2d0ae13da7fcc54b1d15ac2ee0d340c54cd7ca43673f031c8",
-    "assets/database/leftover_db.json": "c9fa566e0cdd4e28d413587ab9ec39eb0cd47cea87dc6c2efc715b5780d6c2d0",
-    "downloads/FrostmourneExporter.zip": "cf60b4665a2b2d4848793d9de13972193797536b7073d7f3b80a680fa0e2f191"
+    "assets/database/db.json": "51a9869bf165961fcf19d6146ca27dc7bfbdcd997e55cc4ebf98b167977c966b",
+    "assets/database/leftover_db.json": "8ed56e81979431d3d313ba2840ca3acd90b6693aa5741cb8be4819771b2ca9aa",
+    "downloads/FrostmourneExporter.zip": "83e4b206da3845e3e6d329af7f86410bdcecdf13237eadc07458f084b687c4ab"
   }
 }
