@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.45 Beta
+
+- Corregidos los bonos de daño base de Sigil of Awareness para Death Strike, Scourge Strike y Obliterate con las reglas de Frostmourne. Sus cinco etapas Epic aplican los valores individuales del cliente, también visibles en los tooltips locales.
+- Aspect of the Viper devuelve maná al acertar con Volley en Frostmourne. Multi-Shot y Volley conceden una devolución por grupo de impactos simultáneos. La duración exacta del cooldown interno del servidor sigue pendiente. Se conserva el comportamiento de Classic.
+
 ## v0.1.44 Beta
 
 - Incorporada la revisión del Sacerdote Sagrado de Frostmourne con Unbroken Faith, Lightwell automático y su glifo, y Divine Hymn con la reutilización de Test of Faith.

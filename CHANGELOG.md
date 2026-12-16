@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.45 Beta
+
+- Corrected the Live base damage granted by Sigil of Awareness for Death Strike, Scourge Strike and Obliterate. Its five Epic stages now use their individual client values, also shown in local item tooltips.
+- Aspect of the Viper now restores mana from landed Volley ticks in Frostmourne. Multi-Shot and Volley award one return per simultaneous group of hits. The server's exact proc cooldown remains unverified. Classic retains its existing behavior.
+
 ## v0.1.44 Beta
 
 - Added the Frostmourne Holy Priest rework, including Unbroken Faith, automatic Lightwell and its glyph, and Divine Hymn with the updated Test of Faith cooldown.
