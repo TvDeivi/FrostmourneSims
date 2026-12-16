@@ -1,5 +1,10 @@
 # FrostmourneSims changelog
 
+## v0.1.44 Beta
+
+- Added the Frostmourne Holy Priest rework, including Unbroken Faith, automatic Lightwell and its glyph, and Divine Hymn with the updated Test of Faith cooldown.
+- Updated healing coefficients, mana costs, Serendipity, Holy Concentration and Spirit scaling. The talent tree keeps existing talent allocations and addon imports compatible. Classic rules are unchanged.
+
 ## v0.1.43 Beta
 
 - Updated the homepage and simulator links to use FrostmourneSims on GitHub and its issue tracker, including crash reports.

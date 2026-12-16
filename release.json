@@ -1,11 +1,11 @@
 {
-  "version": "v0.1.43",
+  "version": "v0.1.44",
   "status": "Beta",
-  "revision": "49a1956",
+  "revision": "181ce4e",
   "sha256": {
-    "lib.wasm": "295a08c897ff2c6c44b7d011e7fd4a0936a95403ebadb35fd2a4f57ee47b4549",
+    "lib.wasm": "8b00b0730993f171fa51db40ffd739e05ad4b2da403dfe3a940f9605bd964bf8",
     "assets/database/db.json": "51a9869bf165961fcf19d6146ca27dc7bfbdcd997e55cc4ebf98b167977c966b",
     "assets/database/leftover_db.json": "8ed56e81979431d3d313ba2840ca3acd90b6693aa5741cb8be4819771b2ca9aa",
-    "downloads/FrostmourneExporter.zip": "c41b63a4abfdcac5a0d92a8c5a8e977f2013241e0981c258afb7b6290abda1f2"
+    "downloads/FrostmourneExporter.zip": "197031116a70ad55defddd4c130b85d9e8ace1938fae5c6eeb7da47ae498ea95"
   }
 }

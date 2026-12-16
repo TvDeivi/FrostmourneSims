@@ -1,5 +1,10 @@
 # Historial de FrostmourneSims
 
+## v0.1.44 Beta
+
+- Incorporada la revisión del Sacerdote Sagrado de Frostmourne con Unbroken Faith, Lightwell automático y su glifo, y Divine Hymn con la reutilización de Test of Faith.
+- Actualizados los coeficientes de sanación, costes de maná, Serendipity, Holy Concentration y el escalado del espíritu. Las asignaciones de talentos y las importaciones existentes conservan su compatibilidad. Se preservan las reglas de Classic.
+
 ## v0.1.43 Beta
 
 - Actualizados los enlaces de inicio y del simulador para usar GitHub y las incidencias de FrostmourneSims, incluidos los informes de fallos.
