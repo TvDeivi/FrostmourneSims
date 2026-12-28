@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.46 Beta
+
+- BiS Finder is available as an experimental tab on every standalone DPS simulator. It searches complete loadouts with the selected character, talents, glyphs, professions and combat settings in local WebAssembly.
+- Filter by phase and exact IDs, include optional upgrades with unknown unlocks, compare gems and enchants, and pause or cancel without changing gear. Repeating an interrupted search with identical inputs in the same tab reuses completed batches.
+- Search, validation and the final equipped-gear comparison use separate samples. Results show the best loadout sampled, uncertainty, alternatives, item warnings and exact-ID JSON export. A search does not certify a mathematical optimum.
+
 ## v0.1.45 Beta
 
 - Corrected the Live base damage granted by Sigil of Awareness for Death Strike, Scourge Strike and Obliterate. Its five Epic stages now use their individual client values, also shown in local item tooltips.

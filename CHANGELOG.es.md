@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.46 Beta
+
+- BiS Finder se incorpora como pestaña experimental a todos los simuladores DPS individuales. Usa el motor WebAssembly local con el personaje, talentos, glifos, profesiones y condiciones de combate activos.
+- Permite filtrar por fase e ID exacto, incluir mejoras con desbloqueo pendiente de confirmar, comparar gemas y encantamientos, pausar y cancelar. Al reiniciar la misma búsqueda en la misma pestaña se reutilizan los lotes completados.
+- La selección y la comparación final frente al equipo actual usan muestras distintas. Se muestran el mejor conjunto encontrado, su incertidumbre, alternativas, avisos y exportación JSON con los IDs exactos. La búsqueda es limitada y no garantiza el óptimo matemático.
+
 ## v0.1.45 Beta
 
 - Corregidos los bonos de daño base de Sigil of Awareness para Death Strike, Scourge Strike y Obliterate con las reglas de Frostmourne. Sus cinco etapas Epic aplican los valores individuales del cliente, también visibles en los tooltips locales.
