@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.50 Beta
+
+- FrostmourneExporter 2.1.0 añade dos botones a /fme. Exportar equipo conserva el código de personaje anterior y la ruta Import > Addon. Exportar mochilas lee el equipo de la mochila principal y las cuatro bolsas que llevas encima. Se excluyen el banco y los objetos equipados.
+- Import > Importar mochilas guarda el inventario en este navegador para la especialización abierta. Puedes consultar los objetos por ranura, eliminar copias individuales y actualizar la lista con una nueva importación. Cada copia conserva el ID exacto de su variante y mejora, sus gemas en orden y su encantamiento.
+- Use saved bags carga las copias compatibles en Batch solo al pulsarlo. Los IDs desconocidos permanecen visibles y quedan fuera del cálculo. Importar las mochilas conserva el equipo activo, los talentos, los glifos, los beneficios, la rotación y los ajustes del personaje.
+
 ## v0.1.49 Beta
 
 - Corregido el fallo al equipar el arco #32336 con Guerrero o Pícaro. Se conservan sus atributos. La restitución requiere una barra de maná y un impacto a distancia acertado.

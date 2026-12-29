@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.50 Beta
+
+- FrostmourneExporter 2.1.0 adds two independent /fme buttons. Exportar equipo keeps the existing character code and Import > Addon workflow. Exportar mochilas captures only wearable gear from the backpack and four carried bags. No bank scan.
+- Import > Importar mochilas saves a separate inventory for this browser and specialization. Inspect items by slot, view tooltips and remove individual copies. Reimport to replace the saved list. IDs, upgrade stages, enchants and gem positions stay attached to each copy.
+- Use saved bags in Batch explicitly loads compatible copies. Unresolved IDs stay visible in the inventory and are never substituted. Inventory import leaves active gear, talents, glyphs, buffs, rotation and simulation settings intact.
+
 ## v0.1.49 Beta
 
 - Fixed a simulation crash when Warriors or Rogues equip Black Bow of the Betrayer #32336. Its stats remain equipped. The mana return now checks for a mana bar and a landed ranged hit.
