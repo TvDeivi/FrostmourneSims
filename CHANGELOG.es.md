@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.47 Beta
+
+- Habilitadas las 30 mejoras Epic restantes (+1 a +5) de seis familias, incluidas las de Golpe de cruzado y Ola de sanación. Las 420 mejoras capturadas conservan su ID exacto. Algunas siguen sin fase de apertura confirmada.
+- El talismán Forethought usa las curas capturadas. El modo estimado hereda el requisito de crítico y los 45 segundos de reutilización interna. El estricto omite ese proc. Los cristales de hielo vivo se pueden activar manualmente sobre un aliado.
+- BiS Finder aplica los mismos límites de gemas al equipo inicial y a los cambios. Tiene en cuenta la mano secundaria obligatoria antes de elegir el arma y prueba umbrales de conjunto con ranuras distintas disponibles.
+
 ## v0.1.46 Beta
 
 - BiS Finder se incorpora como pestaña experimental a todos los simuladores DPS individuales. Usa el motor WebAssembly local con el personaje, talentos, glifos, profesiones y condiciones de combate activos.

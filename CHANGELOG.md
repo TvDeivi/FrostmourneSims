@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.47 Beta
+
+- Enabled the last 30 captured Epic ranks (+1 through +5) across six families, including Crusader Strike and Healing Wave. All 420 captured upgrade records now have exact IDs in the simulator. The original unlock phase is still unknown for some ranks.
+- Forethought Talisman uses the captured healing values. Estimated mode inherits a critical-heal requirement and a 45-second internal cooldown. Strict mode skips that proc. Living Ice Crystals can be activated manually on a friendly target.
+- BiS Finder checks the initial loadout and changes against the same gem constraints, considers a required off-hand before selecting a weapon and samples set thresholds across distinct available slots.
+
 ## v0.1.46 Beta
 
 - BiS Finder is available as an experimental tab on every standalone DPS simulator. It searches complete loadouts with the selected character, talents, glyphs, professions and combat settings in local WebAssembly.
