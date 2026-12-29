@@ -1,1 +1,0 @@
-import"./index-d536d028.chunk.js";import{am as s,em as d}from"./detailed_results-671a066e.chunk.js";s.get();const a=new URLSearchParams(window.location.search);a.has("cssClass")&&document.body.classList.add(a.get("cssClass"));a.has("isIndividualSim")&&document.body.classList.add("individual-sim"),document.body.classList.add("new-tab"),new d(document.body);

@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.51 Beta
+
+- Batch is now a standard tab alongside Gear and BiS Finder. Setup groups equipped pieces and candidates by slot with exact IDs, sockets, enchants, item levels and local tooltips. Search by name, ID, set or item level, or import favorites and FrostmourneExporter 2.1.0 bags.
+- Equipped gear is the unchanged control. Batch compares distinct legal combinations with active talents, glyphs, buffs and rotation. A physical copy cannot fill two slots. Different socket layouts, enchants and upgrade IDs stay distinct. Optional EP-based gem and enchant trials supplement the unmodified combinations.
+- Results show the control and the highest scoring comparisons with paired differences. Equip loads the exact set and returns displaced pieces to the working selection. The saved bag snapshot stays separate. If the selection exceeds browser limits, Batch stops before ranking instead of screening candidates.
+
 ## v0.1.50 Beta
 
 - FrostmourneExporter 2.1.0 adds two independent /fme buttons. Exportar equipo keeps the existing character code and Import > Addon workflow. Exportar mochilas captures only wearable gear from the backpack and four carried bags. No bank scan.

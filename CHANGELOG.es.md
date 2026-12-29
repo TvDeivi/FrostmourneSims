@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.51 Beta
+
+- Batch aparece junto a Gear y BiS Finder. Setup agrupa las piezas equipadas y las candidatas por ranura con sus IDs reales, gemas, encantamientos, nivel de objeto y tooltips locales. Permite buscar por nombre, ID, conjunto o nivel e importar favoritos y mochilas de FrostmourneExporter 2.1.0.
+- El equipo actual sirve de referencia. Se comparan las combinaciones legales distintas con los talentos, glifos, beneficios y rotación activos. Cada copia ocupa una sola ranura. Se distinguen las variantes, los encantamientos y la posición de las gemas. La optimización opcional añade pruebas según los pesos EP y conserva las combinaciones originales.
+- Results muestra la referencia, las mejores comparaciones y sus diferencias emparejadas. Equip carga el conjunto exacto y devuelve las piezas desplazadas a la selección de trabajo. Se conserva la captura de las mochilas. Si la selección excede el límite del navegador, Batch lo indica antes de calcular una clasificación parcial.
+
 ## v0.1.50 Beta
 
 - FrostmourneExporter 2.1.0 añade dos botones a /fme. Exportar equipo conserva el código de personaje anterior y la ruta Import > Addon. Exportar mochilas lee el equipo de la mochila principal y las cuatro bolsas que llevas encima. Se excluyen el banco y los objetos equipados.
