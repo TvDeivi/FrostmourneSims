@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.48 Beta
+
+- Restored 14 to 50 armor penetration rating on 16 exact weapons, including Hailstorm #440491. The engine now uses the permanent rating from the Live spell record. Weapons already carrying the rating retain their stats.
+- Added Illusion #42988 as an explicit APL use. Its six-second shield absorbs up to 1,500 damage. Removal restores 1,500 mana to mana users. Five-minute cooldown.
+- Berserker #442989 now stacks melee and spell critical rating in Estimated. The client lists a 50% chance, 35 per stack, up to three stacks, and 12 seconds. Eligible events follow the base card and remain unverified. Strict skips the proc.
+
 ## v0.1.47 Beta
 
 - Enabled the last 30 captured Epic ranks (+1 through +5) across six families, including Crusader Strike and Healing Wave. All 420 captured upgrade records now have exact IDs in the simulator. The original unlock phase is still unknown for some ranks.

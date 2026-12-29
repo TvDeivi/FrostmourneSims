@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.48 Beta
+
+- Recuperados entre 14 y 50 puntos de penetración de armadura en 16 armas, incluida Granizada #440491. El motor usa el índice permanente del hechizo Live y conserva los valores de las armas que ya lo incluían.
+- Ilusión #42988 admite uso explícito por APL. El escudo dura seis segundos y absorbe hasta 1500 puntos de daño. Al desaparecer devuelve 1500 de maná a quien utilice este recurso. Reutilización de cinco minutos.
+- Rabia del gladiador #442989 suma 35 puntos de crítico por acumulación hasta tres veces durante 12 segundos en modo estimado. El cliente indica un 50 %. Los eventos elegibles se heredan de la carta base y siguen pendientes de verificar. El modo estricto omite el proc.
+
 ## v0.1.47 Beta
 
 - Habilitadas las 30 mejoras Epic restantes (+1 a +5) de seis familias, incluidas las de Golpe de cruzado y Ola de sanación. Las 420 mejoras capturadas conservan su ID exacto. Algunas siguen sin fase de apertura confirmada.
