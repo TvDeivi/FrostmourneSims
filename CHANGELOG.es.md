@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.49 Beta
+
+- Corregido el fallo al equipar el arco #32336 con Guerrero o Pícaro. Se conservan sus atributos. La restitución requiere una barra de maná y un impacto a distancia acertado.
+- BiS Finder puede comparar el cambio simultáneo de gema y encantamiento durante el refinamiento. Participan también las ranuras secundarias, la hebilla y las ranuras activas de herrería. La semilla reparte el mismo presupuesto entre las ranuras permitidas.
+- Los candidatos repetidos dejan libre presupuesto para otras pruebas. Las parejas de anillos o abalorios únicos incompatibles quedan fuera de la búsqueda. El equipo original se conserva como referencia.
+
 ## v0.1.48 Beta
 
 - Recuperados entre 14 y 50 puntos de penetración de armadura en 16 armas, incluida Granizada #440491. El motor usa el índice permanente del hechizo Live y conserva los valores de las armas que ya lo incluían.

@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.49 Beta
+
+- Fixed a simulation crash when Warriors or Rogues equip Black Bow of the Betrayer #32336. Its stats remain equipped. The mana return now checks for a mana bar and a landed ranged hit.
+- BiS Finder can now test a socket and its enchant together during refinement. Secondary sockets, belt buckles and active blacksmith sockets participate. A seeded draw spreads the same simulation budget over eligible slots.
+- Repeated neighbors no longer consume independent trials. Equipped unique ring or trinket conflicts are excluded from the candidate pool. The original gear is retained for comparison.
+
 ## v0.1.48 Beta
 
 - Restored 14 to 50 armor penetration rating on 16 exact weapons, including Hailstorm #440491. The engine now uses the permanent rating from the Live spell record. Weapons already carrying the rating retain their stats.
