@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.56 Beta
+
+- BiS Finder reutiliza Adaptive de Batch para cruzar configuraciones completas, explorar sinergias y mantener candidatos aleatorios. Los filtros permiten fijar IDs exactos.
+- Ligera, Equilibrada, Profunda y Personalizada separan la exploración de las iteraciones finales. Al cancelar se conservan hasta cinco muestras preliminares. Equipar requiere una acción explícita.
+- Los resultados indican presupuesto y duplicados. La comprobación independiente mide la incertidumbre del DPS y no garantiza el óptimo global. Se mantienen los límites de fase, profesiones y mejoras.
+
 ## v0.1.55 Beta
 
 - Equipo, Batch y BiS Finder comparten una fase guardada. Los perfiles nuevos empiezan en la fase 2. Todas las fases permite comparar entre etapas. Los catálogos futuros son provisionales.

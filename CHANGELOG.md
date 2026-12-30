@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.56 Beta
+
+- BiS Finder now uses the Batch Adaptive search core to combine complete gear sets, explore synergy and keep room for random candidates. Lock exact item IDs in the filters.
+- Light, Balanced, Deep and Custom separate exploration budget from final iterations. Cancelling keeps up to five preliminary samples for inspection. Equipping always takes an explicit action.
+- Results report the budget and duplicate proposals. An independent check measures DPS uncertainty without claiming the global optimum. Phase, profession and enhancement limits remain in force.
+
 ## v0.1.55 Beta
 
 - Gear, Batch and BiS Finder share one saved equipment phase. New profiles start in Phase 2. Choose All phases to compare across tiers. Future pools are provisional.
