@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.55 Beta
+
+- Gear, Batch and BiS Finder share one saved equipment phase. New profiles start in Phase 2. Choose All phases to compare across tiers. Future pools are provisional.
+- Phase 2.5 projects ToC 10/25 normal drops into Ruins of Karazhan. Heroic drops remain outside that pool. Phase 2 retains T7 Epic +1 and one Stormjewel.
+- Batch keeps imported copies and skips candidates outside the selected phase. Results identify the search phase and warn about incomplete legendary effects.
+
 ## v0.1.54 Beta
 
 - Batch and BiS Finder now compare items, sockets and enchants separately, with set, meta and stat changes. Counts distinguish upgrades already fitted on available copies from new applications. Loose supplies and prices are not included.

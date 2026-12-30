@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.55 Beta
+
+- Equipo, Batch y BiS Finder comparten una fase guardada. Los perfiles nuevos empiezan en la fase 2. Todas las fases permite comparar entre etapas. Los catálogos futuros son provisionales.
+- La fase 2.5 incluye la previsión de ToC 10 y 25 normal para Ruinas de Karazhan. Quedan fuera las versiones heroicas. La fase 2 conserva Epic +1 de T7 y una sola joya de tormenta.
+- Batch conserva las copias importadas y excluye de la búsqueda las que quedan fuera de fase. Los resultados identifican la fase y advierten sobre efectos legendarios incompletos.
+
 ## v0.1.54 Beta
 
 - Batch y BiS Finder separan los cambios de objetos, ranuras y encantamientos. Muestran diferencias de estadísticas, conjuntos y meta. El resumen distingue lo que ya está instalado en las copias disponibles de las aplicaciones necesarias. No cuenta materiales sueltos ni estima precios.

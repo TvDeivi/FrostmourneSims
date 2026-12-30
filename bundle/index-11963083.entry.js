@@ -1,1 +1,0 @@
-import"./index-d536d028.chunk.js";import{S as s,T as e}from"./detailed_results-bfebb15c.chunk.js";import{S as i,P as n}from"./individual_sim_ui-61442bcb.chunk.js";import{W as t}from"./sim-fa771aaf.chunk.js";import"./community_presets-f1010f81.chunk.js";const a=new i,m=new n(s.SpecWarlock,a);a.raid.setPlayer(e.nextEventID(),0,m),new t(document.body,m);
