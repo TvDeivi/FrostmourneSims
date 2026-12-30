@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.53 Beta
+
+- Adaptive en Batch explora combinaciones alrededor de varios equipos simulados, cruza grupos de ranuras y reserva parte del presupuesto para exploración aleatoria. Busca transiciones de conjuntos, compensaciones de índices, armas, abalorios y procs. Presupuestos Light, Balanced, Deep y Custom. Quick y Exhaustive siguen disponibles por separado.
+- La optimización opcional de gemas reutiliza estados compactos y conserva las copias originales como alternativas. Las gemas y encantamientos nuevos respetan la fase del servidor. Cada etapa emplea un intervalo de semillas separado.
+- Los resultados comparan la mejor alternativa con el equipo actual mediante DPS, porcentajes, cambios por ranura, estadísticas calculadas, bonus de conjunto, incertidumbre y tiempos. Una búsqueda por muestreo puede omitir el óptimo global. BiS Finder y las mecánicas de combate permanecen sin cambios.
+
 ## v0.1.52 Beta
 
 - Batch estima las combinaciones antes de validar gemas, cede el control durante la preparación, admite cancelación y envía lotes acotados a WebAssembly. Quick y Adaptive identifican las búsquedas por muestreo y repiten los finalistas con otra semilla. Exhaustive comprueba todas las combinaciones legales de equipo o explica por qué no puede completarlas. La optimización opcional por EP conserva también las copias originales.

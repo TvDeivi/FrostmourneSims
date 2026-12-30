@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.53 Beta
+
+- Batch Adaptive now explores combinations around multiple simulated contenders, mixes their slot groups and reserves room for random exploration. It also targets set transitions, opposing rating changes, weapons, trinkets and procs. Light, Balanced, Deep and Custom budgets control screening and refinement. Quick and Exhaustive remain separate.
+- Optional socket optimization reuses compact states and keeps the original copies as alternatives. New gems and enchants respect the active server tier. Each simulation stage now uses a disjoint seed range.
+- Results compare the best alternative against equipped gear with DPS, percentages, changes by slot, computed stats, set bonuses, uncertainty and timings. Sampled searches can miss the global optimum. BiS Finder and combat mechanics are unchanged.
+
 ## v0.1.52 Beta
 
 - Batch counts equipment rows before gem validation. It now yields during preparation, streams bounded requests to WebAssembly, supports cancellation and labels sampled results. Quick and Adaptive screen large inventories and retest finalists on a fresh seed. Exhaustive checks every legal equipment combination or reports why it cannot finish. Optional EP-based enhancements supplement the original copies.
