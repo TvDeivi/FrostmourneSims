@@ -1,5 +1,12 @@
 # Historial de FrostmourneSims
 
+## v0.1.52 Beta
+
+- Batch estima las combinaciones antes de validar gemas, cede el control durante la preparación, admite cancelación y envía lotes acotados a WebAssembly. Quick y Adaptive identifican las búsquedas por muestreo y repiten los finalistas con otra semilla. Exhaustive comprueba todas las combinaciones legales de equipo o explica por qué no puede completarlas. La optimización opcional por EP conserva también las copias originales.
+- Las mochilas conservan gemas, encantamientos y cantidades exactas independientemente de las sugerencias del catálogo. Se excluyen herramientas de profesión. Se mantiene el formato del exportador 2.1.0.
+- Gracias a @perseo894-sudo por [#3](https://github.com/TvDeivi/FrostmourneSims/issues/3) y [#4](https://github.com/TvDeivi/FrostmourneSims/issues/4). En T8 se ofrecen mejoras Epic +1 documentadas de T7. Los rangos +2 a +5 quedan fuera incluso al incluir fases desconocidas. El límite conjunto de una Stormjewel por equipo en T8 es provisional y sigue pendiente de corroboración independiente en Live. No se aplica a todas las gemas épicas.
+- BiS Finder incorpora controles en español e inglés, nombres de especialización legibles, diagnósticos avanzados y validación de gemas sobre el equipo completo. La calidad por sí sola no determina la selección.
+
 ## v0.1.51 Beta
 
 - Batch aparece junto a Gear y BiS Finder. Setup agrupa las piezas equipadas y las candidatas por ranura con sus IDs reales, gemas, encantamientos, nivel de objeto y tooltips locales. Permite buscar por nombre, ID, conjunto o nivel e importar favoritos y mochilas de FrostmourneExporter 2.1.0.

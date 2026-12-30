@@ -1,5 +1,12 @@
 # FrostmourneSims changelog
 
+## v0.1.52 Beta
+
+- Batch counts equipment rows before gem validation. It now yields during preparation, streams bounded requests to WebAssembly, supports cancellation and labels sampled results. Quick and Adaptive screen large inventories and retest finalists on a fresh seed. Exhaustive checks every legal equipment combination or reports why it cannot finish. Optional EP-based enhancements supplement the original copies.
+- Imported bags retain exact sockets, enchants and quantities separately from catalog suggestions. Profession tools are skipped. The exporter format stays at 2.1.0.
+- Thanks to @perseo894-sudo for [#3](https://github.com/TvDeivi/FrostmourneSims/issues/3) and [#4](https://github.com/TvDeivi/FrostmourneSims/issues/4). T8 searches offer documented T7 Epic +1 upgrades, not +2 through +5. Unknown unlocks cannot bypass that ceiling. One Stormjewel per T8 set is a conservative group rule pending independent Live confirmation. Ordinary epic gems do not share that limit.
+- BiS Finder now has Spanish and English controls, readable specialization names, advanced diagnostics and whole-loadout socket checks. Quality alone does not determine gem selection.
+
 ## v0.1.51 Beta
 
 - Batch is now a standard tab alongside Gear and BiS Finder. Setup groups equipped pieces and candidates by slot with exact IDs, sockets, enchants, item levels and local tooltips. Search by name, ID, set or item level, or import favorites and FrostmourneExporter 2.1.0 bags.
