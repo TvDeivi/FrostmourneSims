@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.54 Beta
+
+- Batch and BiS Finder now compare items, sockets and enchants separately, with set, meta and stat changes. Counts distinguish upgrades already fitted on available copies from new applications. Loose supplies and prices are not included.
+- Significant gains, losses and inconclusive differences are labelled explicitly. Batch accounts for multiple comparisons. Check the size of the difference against the changes required before spending gold.
+- Validate one alternative against the original setup with fresh paired seeds, progress and cancellation. The search order and your active character remain unchanged. Spanish Batch labels and compact results.
+
 ## v0.1.53 Beta
 
 - Batch Adaptive now explores combinations around multiple simulated contenders, mixes their slot groups and reserves room for random exploration. It also targets set transitions, opposing rating changes, weapons, trinkets and procs. Light, Balanced, Deep and Custom budgets control screening and refinement. Quick and Exhaustive remain separate.

@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.54 Beta
+
+- Batch y BiS Finder separan los cambios de objetos, ranuras y encantamientos. Muestran diferencias de estadísticas, conjuntos y meta. El resumen distingue lo que ya está instalado en las copias disponibles de las aplicaciones necesarias. No cuenta materiales sueltos ni estima precios.
+- Se distinguen mejoras y pérdidas significativas de los resultados inconcluyentes. Batch tiene en cuenta las comparaciones múltiples. Antes de gastar oro, compara la magnitud de la diferencia con los cambios necesarios.
+- Puedes validar una alternativa frente al equipo inicial con semillas emparejadas nuevas, progreso y cancelación. Se mantienen el orden de búsqueda y el personaje activo. Resultados compactos y controles de Batch en español.
+
 ## v0.1.53 Beta
 
 - Adaptive en Batch explora combinaciones alrededor de varios equipos simulados, cruza grupos de ranuras y reserva parte del presupuesto para exploración aleatoria. Busca transiciones de conjuntos, compensaciones de índices, armas, abalorios y procs. Presupuestos Light, Balanced, Deep y Custom. Quick y Exhaustive siguen disponibles por separado.
