@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.57 Beta
+
+- Batch y BiS Finder muestran una configuración de solo lectura con la distribución de Equipo. Alterna entre el original y el finalista, filtra las ranuras modificadas o pulsa una pieza destacada para ver ambas copias.
+- Los indicadores distinguen cambios de objeto, gema y encantamiento. Se reutilizan los tooltips locales y se muestran los materiales agrupados con sus iconos disponibles.
+- La lista compacta de finalistas indica diferencias y estado estadístico. Los intervalos, estadísticas y detalles técnicos se pueden desplegar. Sin cambios en los cálculos de búsqueda ni combate.
+
 ## v0.1.56 Beta
 
 - BiS Finder reutiliza Adaptive de Batch para cruzar configuraciones completas, explorar sinergias y mantener candidatos aleatorios. Los filtros permiten fijar IDs exactos.

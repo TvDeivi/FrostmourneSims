@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.57 Beta
+
+- Batch and BiS Finder now show one read-only Gear layout at a time. Switch between the original and the selected finalist, filter to changed slots or select a highlighted piece to inspect both copies.
+- Item, gem and enchant markers distinguish what changed. Local tooltips, gem icons and grouped materials help check the details before equipping.
+- Compact finalists show differences and statistical status. Confidence intervals, stats and technical details are collapsible. Search and combat calculations are unchanged.
+
 ## v0.1.56 Beta
 
 - BiS Finder now uses the Batch Adaptive search core to combine complete gear sets, explore synergy and keep room for random candidates. Lock exact item IDs in the filters.
