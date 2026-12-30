@@ -1,5 +1,11 @@
 # Historial de FrostmourneSims
 
+## v0.1.58 Beta
+
+- Embersoul y Doomhammer vuelven a aparecer como armas base. Una etiqueta de procedencia hacía que se ocultaran como mejoras.
+- Corregidas 62 piezas T8 por ID Live, incluidas las importaciones de Feral. Recuperado el poder de ataque a distancia en otras seis piezas de Cazador. Faltan datos Live para seis fichas heredadas.
+- Gracias a @perseo894-sudo por comunicar #5 y #6.
+
 ## v0.1.57 Beta
 
 - Batch y BiS Finder muestran una configuración de solo lectura con la distribución de Equipo. Alterna entre el original y el finalista, filtra las ranuras modificadas o pulsa una pieza destacada para ver ambas copias.

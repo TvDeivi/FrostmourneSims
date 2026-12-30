@@ -1,5 +1,11 @@
 # FrostmourneSims changelog
 
+## v0.1.58 Beta
+
+- Restored Embersoul and Doomhammer as base weapons. A source label incorrectly hid them as upgrades.
+- Corrected 62 Tier 8 items using exact Live IDs, including Feral imports. Restored ranged attack power on six additional Hunter pieces. Six legacy Tier 8 records still need Live data.
+- Thanks to @perseo894-sudo for reporting #5 and #6.
+
 ## v0.1.57 Beta
 
 - Batch and BiS Finder now show one read-only Gear layout at a time. Switch between the original and the selected finalist, filter to changed slots or select a highlighted piece to inspect both copies.
