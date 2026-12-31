@@ -1,5 +1,12 @@
 # FrostmourneSims changelog
 
+## v0.1.59 Beta
+
+- Phase 2 allows one fishing Stormjewel across all slots, no regular epic cuts and at most three Dragon’s Eyes with Jewelcrafting. Gear, Batch, BiS Finder and gem tools now enforce the confirmed limits. Saved characters retain their exact IDs.
+- BiS Finder avoids strictly weaker ordinary cuts of the same color and stat mix while preserving cap alternatives. Physical gem suggestions now respect phase 2. New mages start with the existing Fire P2 gear preset.
+- Replaced all six remaining inherited T8 profiles using Frostmourne encyclopedia screenshots. Thanks to @perseo894-sudo for #4 and #5.
+- Fixed cross-character capacitor auras during concurrent simulations, including Reign of the Dead.
+
 ## v0.1.58 Beta
 
 - Restored Embersoul and Doomhammer as base weapons. A source label incorrectly hid them as upgrades.

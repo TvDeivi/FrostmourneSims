@@ -1,5 +1,12 @@
 # Historial de FrostmourneSims
 
+## v0.1.59 Beta
+
+- Fase 2 permite una sola Stormjewel de pesca en todo el equipo, ninguna gema épica normal y hasta tres Ojos de dragón con Joyería. Gear, Batch, BiS Finder y los optimizadores aplican los límites confirmados. Los personajes guardados conservan sus IDs.
+- BiS Finder evita cortes normales estrictamente inferiores de igual color y atributos, respetando alternativas de caps. Las sugerencias físicas respetan la fase 2. Los magos nuevos usan el equipo del preset Fuego P2.
+- Sustituidas las seis fichas T8 heredadas pendientes mediante capturas de la enciclopedia de Frostmourne. Gracias a @perseo894-sudo por #4 y #5.
+- Corregido el cruce de auras entre personajes al simular en paralelo, incluido Reign of the Dead.
+
 ## v0.1.58 Beta
 
 - Embersoul y Doomhammer vuelven a aparecer como armas base. Una etiqueta de procedencia hacía que se ocultaran como mejoras.
