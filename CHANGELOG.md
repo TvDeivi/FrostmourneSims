@@ -1,5 +1,9 @@
 # FrostmourneSims changelog
 
+## v0.1.60 Beta
+
+- Corrected 1,741 equipment records from exact Live IDs, including 106 item levels, ranged attack power, permanent bonuses, weapon damage, sockets and profession requirements. Existing proc estimates and phase rules are unchanged.
+
 ## v0.1.59 Beta
 
 - Phase 2 allows one fishing Stormjewel across all slots, no regular epic cuts and at most three Dragon’s Eyes with Jewelcrafting. Gear, Batch, BiS Finder and gem tools now enforce the confirmed limits. Saved characters retain their exact IDs.

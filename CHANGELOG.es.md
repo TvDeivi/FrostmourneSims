@@ -1,5 +1,9 @@
 # Historial de FrostmourneSims
 
+## v0.1.60 Beta
+
+- Corregidas 1.741 fichas por ID exacto de Live, incluidos 106 niveles de objeto, poder de ataque a distancia, bonus permanentes, daño de armas, bonus de ranura y requisitos de profesión. Se conservan las estimaciones de procs y las reglas de fase.
+
 ## v0.1.59 Beta
 
 - Fase 2 permite una sola Stormjewel de pesca en todo el equipo, ninguna gema épica normal y hasta tres Ojos de dragón con Joyería. Gear, Batch, BiS Finder y los optimizadores aplican los límites confirmados. Los personajes guardados conservan sus IDs.
