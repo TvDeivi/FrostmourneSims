@@ -1,5 +1,9 @@
 # Historial de FrostmourneSims
 
+## v0.1.61 Beta
+
+- Añadidos 35 efectos de activación manual de abalorios Live con valores y tiempos de reutilización propios. Corregidos avisos de armas con pasivos y la línea errónea de penetración de armadura de Augurio de ruina. Classic se conserva.
+
 ## v0.1.60 Beta
 
 - Corregidas 1.741 fichas por ID exacto de Live, incluidos 106 niveles de objeto, poder de ataque a distancia, bonus permanentes, daño de armas, bonus de ranura y requisitos de profesión. Se conservan las estimaciones de procs y las reglas de fase.

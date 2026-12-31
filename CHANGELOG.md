@@ -1,5 +1,9 @@
 # FrostmourneSims changelog
 
+## v0.1.61 Beta
+
+- Added 35 Live on-use trinket effects with exact item IDs, magnitudes, durations and shared cooldowns. Corrected passive weapon warnings and the misleading armor penetration line on Omen of Ruin. Classic remains unchanged.
+
 ## v0.1.60 Beta
 
 - Corrected 1,741 equipment records from exact Live IDs, including 106 item levels, ranged attack power, permanent bonuses, weapon damage, sockets and profession requirements. Existing proc estimates and phase rules are unchanged.

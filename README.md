@@ -1,6 +1,6 @@
-# FrostmourneSims v0.1.60 Beta
+# FrostmourneSims v0.1.61 Beta
 
-Static GitHub Pages distribution of the reviewed build `86410a9`.
+Static GitHub Pages distribution of the reviewed build `d7be33e`.
 
 Based on [WoWSims WotLK](https://github.com/wowsims/wotlk) (MIT). Compatible adaptations also draw on [Whitemane-FM/wotlksim](https://github.com/Whitemane-FM/wotlksim) and [Poli93/wotlk](https://github.com/Poli93/wotlk). Batch UI reference: [WoWSims MoP](https://github.com/wowsims/mop), MIT, copyright (c) 2022 wowsims team. See `LICENSE` and the separate WoWSims Exporter license inside the addon archive.
 
